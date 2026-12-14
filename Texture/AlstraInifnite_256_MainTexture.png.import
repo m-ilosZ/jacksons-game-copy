@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://82et23ffjolw"
-path="res://.godot/imported/AlstraInifnite_256_MainTexture.png-ed0add12ca1a32e3cba5a090de6fdd79.ctex"
+path="res://.godot/imported/AlstraInifnite_256_MainTexture.png-cad6871607476a3c1d14cf713e072a3d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ShooterEssentials_PolyPack-Starter_alstraInfinite/Texture/AlstraInifnite_256_MainTexture.png"
-dest_files=["res://.godot/imported/AlstraInifnite_256_MainTexture.png-ed0add12ca1a32e3cba5a090de6fdd79.ctex"]
+source_file="res://Texture/AlstraInifnite_256_MainTexture.png"
+dest_files=["res://.godot/imported/AlstraInifnite_256_MainTexture.png-cad6871607476a3c1d14cf713e072a3d.ctex"]
 
 [params]
 

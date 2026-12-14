@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://tsav73xq8ei0"
-path="res://.godot/imported/FieldRadioV1.glb-98e2b4b1a84d6058185c05d39d20b083.scn"
+path="res://.godot/imported/FieldRadioV1.glb-cd0b108c5662109c12d2cccb7423f4cf.scn"
 
 [deps]
 
-source_file="res://assets/ShooterEssentials_PolyPack-Starter_alstraInfinite/GLB/Props/FieldRadioV1.glb"
-dest_files=["res://.godot/imported/FieldRadioV1.glb-98e2b4b1a84d6058185c05d39d20b083.scn"]
+source_file="res://Props/FieldRadioV1.glb"
+dest_files=["res://.godot/imported/FieldRadioV1.glb-cd0b108c5662109c12d2cccb7423f4cf.scn"]
 
 [params]
 

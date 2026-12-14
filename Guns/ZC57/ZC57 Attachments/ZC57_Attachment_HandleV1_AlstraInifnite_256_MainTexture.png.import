@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://648y1vhuan2g"
-path.s3tc="res://.godot/imported/ZC57_Attachment_HandleV1_AlstraInifnite_256_MainTexture.png-ae5182f6f6cc1b89464710b5ce9d447a.s3tc.ctex"
+path.s3tc="res://.godot/imported/ZC57_Attachment_HandleV1_AlstraInifnite_256_MainTexture.png-da0fd84b8e682174ba5316f52af7054d.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://assets/ShooterEssentials_PolyPack-Starter_alstraInfinite/GLB/Guns/ZC57/ZC57 Attachments/ZC57_Attachment_HandleV1_AlstraInifnite_256_MainTexture.png"
-dest_files=["res://.godot/imported/ZC57_Attachment_HandleV1_AlstraInifnite_256_MainTexture.png-ae5182f6f6cc1b89464710b5ce9d447a.s3tc.ctex"]
+source_file="res://Guns/ZC57/ZC57 Attachments/ZC57_Attachment_HandleV1_AlstraInifnite_256_MainTexture.png"
+dest_files=["res://.godot/imported/ZC57_Attachment_HandleV1_AlstraInifnite_256_MainTexture.png-da0fd84b8e682174ba5316f52af7054d.s3tc.ctex"]
 
 [params]
 

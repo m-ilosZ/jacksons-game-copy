@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://lwd8uagi2ha7"
-path.s3tc="res://.godot/imported/M67V1_Rigged_AlstraInifnite_256_MainTexture.png-f4b45d6d367b31f960311819c725855b.s3tc.ctex"
+path.s3tc="res://.godot/imported/M67V1_Rigged_AlstraInifnite_256_MainTexture.png-c41b74aeaa7f12a852d02ff17861429a.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://assets/ShooterEssentials_PolyPack-Starter_alstraInfinite/GLB/Guns/Grenades/M67V1_Rigged_AlstraInifnite_256_MainTexture.png"
-dest_files=["res://.godot/imported/M67V1_Rigged_AlstraInifnite_256_MainTexture.png-f4b45d6d367b31f960311819c725855b.s3tc.ctex"]
+source_file="res://Guns/Grenades/M67V1_Rigged_AlstraInifnite_256_MainTexture.png"
+dest_files=["res://.godot/imported/M67V1_Rigged_AlstraInifnite_256_MainTexture.png-c41b74aeaa7f12a852d02ff17861429a.s3tc.ctex"]
 
 [params]
 

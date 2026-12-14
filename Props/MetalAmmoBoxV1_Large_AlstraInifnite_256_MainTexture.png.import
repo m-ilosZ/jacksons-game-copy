@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cwy4n8pr1hjqd"
-path.s3tc="res://.godot/imported/MetalAmmoBoxV1_Large_AlstraInifnite_256_MainTexture.png-5250bfe5a448fedf7f3e4447e5503b72.s3tc.ctex"
+path.s3tc="res://.godot/imported/MetalAmmoBoxV1_Large_AlstraInifnite_256_MainTexture.png-ef993b0d04fd0688dcc5e9edffae7e87.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://assets/ShooterEssentials_PolyPack-Starter_alstraInfinite/GLB/Props/MetalAmmoBoxV1_Large_AlstraInifnite_256_MainTexture.png"
-dest_files=["res://.godot/imported/MetalAmmoBoxV1_Large_AlstraInifnite_256_MainTexture.png-5250bfe5a448fedf7f3e4447e5503b72.s3tc.ctex"]
+source_file="res://Props/MetalAmmoBoxV1_Large_AlstraInifnite_256_MainTexture.png"
+dest_files=["res://.godot/imported/MetalAmmoBoxV1_Large_AlstraInifnite_256_MainTexture.png-ef993b0d04fd0688dcc5e9edffae7e87.s3tc.ctex"]
 
 [params]
 

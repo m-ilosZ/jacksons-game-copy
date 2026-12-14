@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://d3fgqfweb20ip"
-path="res://.godot/imported/ZC57_Attachment_SuppressorV1.glb-cc9c2e0e7319def9a882518ca9d88330.scn"
+path="res://.godot/imported/ZC57_Attachment_SuppressorV1.glb-b107eb67670de066d1209a4d353ab906.scn"
 
 [deps]
 
-source_file="res://assets/ShooterEssentials_PolyPack-Starter_alstraInfinite/GLB/Guns/ZC57/ZC57 Attachments/ZC57_Attachment_SuppressorV1.glb"
-dest_files=["res://.godot/imported/ZC57_Attachment_SuppressorV1.glb-cc9c2e0e7319def9a882518ca9d88330.scn"]
+source_file="res://Guns/ZC57/ZC57 Attachments/ZC57_Attachment_SuppressorV1.glb"
+dest_files=["res://.godot/imported/ZC57_Attachment_SuppressorV1.glb-b107eb67670de066d1209a4d353ab906.scn"]
 
 [params]
 

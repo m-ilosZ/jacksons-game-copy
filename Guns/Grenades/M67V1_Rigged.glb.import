@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://prnv48l01efq"
-path="res://.godot/imported/M67V1_Rigged.glb-9aa793acba5f43e873a1e71218cbe8b4.scn"
+path="res://.godot/imported/M67V1_Rigged.glb-ffa75b8151d0df1ecec3e0f809ed2c6f.scn"
 
 [deps]
 
-source_file="res://assets/ShooterEssentials_PolyPack-Starter_alstraInfinite/GLB/Guns/Grenades/M67V1_Rigged.glb"
-dest_files=["res://.godot/imported/M67V1_Rigged.glb-9aa793acba5f43e873a1e71218cbe8b4.scn"]
+source_file="res://Guns/Grenades/M67V1_Rigged.glb"
+dest_files=["res://.godot/imported/M67V1_Rigged.glb-ffa75b8151d0df1ecec3e0f809ed2c6f.scn"]
 
 [params]
 

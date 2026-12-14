@@ -1,5 +1,5 @@
 extends Node3D
-
+## hi its sam
 var peer = ENetMultiplayerPeer.new()
 @export var player_scene : PackedScene
 @onready var ip_input: LineEdit = $CanvasLayer/IPInput

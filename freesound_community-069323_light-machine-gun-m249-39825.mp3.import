@@ -3,12 +3,12 @@
 importer="mp3"
 type="AudioStreamMP3"
 uid="uid://bvb1kbfbfinvt"
-path="res://.godot/imported/freesound_community-069323_light-machine-gun-m249-39825.mp3-c928fd54cc785994eb685478f5e67424.mp3str"
+path="res://.godot/imported/freesound_community-069323_light-machine-gun-m249-39825.mp3-0f51836c8e6474e53e3a639ee21db5df.mp3str"
 
 [deps]
 
-source_file="res://assets/freesound_community-069323_light-machine-gun-m249-39825.mp3"
-dest_files=["res://.godot/imported/freesound_community-069323_light-machine-gun-m249-39825.mp3-c928fd54cc785994eb685478f5e67424.mp3str"]
+source_file="res://freesound_community-069323_light-machine-gun-m249-39825.mp3"
+dest_files=["res://.godot/imported/freesound_community-069323_light-machine-gun-m249-39825.mp3-0f51836c8e6474e53e3a639ee21db5df.mp3str"]
 
 [params]
 

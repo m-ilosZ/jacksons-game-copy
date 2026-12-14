@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c1us5w172v12q"
-path="res://.godot/imported/MetalAmmoBoxV1_Large_Lid.glb-c57e1254e7f5c58b75ddb5e228dc478e.scn"
+path="res://.godot/imported/MetalAmmoBoxV1_Large_Lid.glb-d397ab4146c820e51f400668e5cdfe9a.scn"
 
 [deps]
 
-source_file="res://assets/ShooterEssentials_PolyPack-Starter_alstraInfinite/GLB/Props/MetalAmmoBoxV1 Parts/MetalAmmoBoxV1_Large_Lid.glb"
-dest_files=["res://.godot/imported/MetalAmmoBoxV1_Large_Lid.glb-c57e1254e7f5c58b75ddb5e228dc478e.scn"]
+source_file="res://Props/MetalAmmoBoxV1 Parts/MetalAmmoBoxV1_Large_Lid.glb"
+dest_files=["res://.godot/imported/MetalAmmoBoxV1_Large_Lid.glb-d397ab4146c820e51f400668e5cdfe9a.scn"]
 
 [params]
 

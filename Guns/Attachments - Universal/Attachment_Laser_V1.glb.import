@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bjnhhipqo0i50"
-path="res://.godot/imported/Attachment_Laser_V1.glb-4cb24758c7f9a1bcf8b136a0615d31fe.scn"
+path="res://.godot/imported/Attachment_Laser_V1.glb-4331ff33985f279624a04a9925e27af7.scn"
 
 [deps]
 
-source_file="res://assets/ShooterEssentials_PolyPack-Starter_alstraInfinite/GLB/Guns/Attachments - Universal/Attachment_Laser_V1.glb"
-dest_files=["res://.godot/imported/Attachment_Laser_V1.glb-4cb24758c7f9a1bcf8b136a0615d31fe.scn"]
+source_file="res://Guns/Attachments - Universal/Attachment_Laser_V1.glb"
+dest_files=["res://.godot/imported/Attachment_Laser_V1.glb-4331ff33985f279624a04a9925e27af7.scn"]
 
 [params]
 

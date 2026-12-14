@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://02l1xfanyphn"
-path="res://.godot/imported/ZC57_Attachment_HandleV2.glb-d09ff279f7f693f79a5fe48da27227f1.scn"
+path="res://.godot/imported/ZC57_Attachment_HandleV2.glb-75a19c0e8d692a9c3bb3e2860d197a1b.scn"
 
 [deps]
 
-source_file="res://assets/ShooterEssentials_PolyPack-Starter_alstraInfinite/GLB/Guns/ZC57/ZC57 Attachments/ZC57_Attachment_HandleV2.glb"
-dest_files=["res://.godot/imported/ZC57_Attachment_HandleV2.glb-d09ff279f7f693f79a5fe48da27227f1.scn"]
+source_file="res://Guns/ZC57/ZC57 Attachments/ZC57_Attachment_HandleV2.glb"
+dest_files=["res://.godot/imported/ZC57_Attachment_HandleV2.glb-75a19c0e8d692a9c3bb3e2860d197a1b.scn"]
 
 [params]
 

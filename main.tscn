@@ -3,8 +3,8 @@
 [ext_resource type="Script" uid="uid://bp6fod8b87yhm" path="res://main.gd" id="1_0xm2m"]
 [ext_resource type="PackedScene" uid="uid://dpx72icv41w15" path="res://player1.tscn" id="1_ig7tw"]
 [ext_resource type="Script" uid="uid://bxdlnv4cy2gh7" path="res://label.gd" id="3_h2yge"]
-[ext_resource type="Texture2D" uid="uid://dncrnptks4s6x" path="res://assets/Jackson + Milsoz (1).png" id="4_1bvp3"]
-[ext_resource type="Texture2D" uid="uid://cx0olavpftspp" path="res://assets/images (1).jpeg" id="5_lquwl"]
+[ext_resource type="Texture2D" uid="uid://dncrnptks4s6x" path="res://Jackson + Milsoz (1).png" id="4_1bvp3"]
+[ext_resource type="Texture2D" uid="uid://cx0olavpftspp" path="res://images (1).jpeg" id="5_lquwl"]
 [ext_resource type="Script" uid="uid://dvf53vxwj7wmb" path="res://boost_pad.gd" id="6_7mycd"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_0xm2m"]

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bu4xnsy3gpb65"
-path="res://.godot/imported/ZC57_Attachment_OpticV1.glb-f1f047e557a11e69b24bed7231a9c548.scn"
+path="res://.godot/imported/ZC57_Attachment_OpticV1.glb-8991d430f0bd69fc8246e7571ad889d1.scn"
 
 [deps]
 
-source_file="res://assets/ShooterEssentials_PolyPack-Starter_alstraInfinite/GLB/Guns/ZC57/ZC57 Attachments/ZC57_Attachment_OpticV1.glb"
-dest_files=["res://.godot/imported/ZC57_Attachment_OpticV1.glb-f1f047e557a11e69b24bed7231a9c548.scn"]
+source_file="res://Guns/ZC57/ZC57 Attachments/ZC57_Attachment_OpticV1.glb"
+dest_files=["res://.godot/imported/ZC57_Attachment_OpticV1.glb-8991d430f0bd69fc8246e7571ad889d1.scn"]
 
 [params]
 

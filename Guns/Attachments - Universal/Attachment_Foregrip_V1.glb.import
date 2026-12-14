@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://w25v07rkrw6b"
-path="res://.godot/imported/Attachment_Foregrip_V1.glb-4fc5de90278a3ad5e4f24f60987f907b.scn"
+path="res://.godot/imported/Attachment_Foregrip_V1.glb-4c94aeb3117be3495c562522b75a1cda.scn"
 
 [deps]
 
-source_file="res://assets/ShooterEssentials_PolyPack-Starter_alstraInfinite/GLB/Guns/Attachments - Universal/Attachment_Foregrip_V1.glb"
-dest_files=["res://.godot/imported/Attachment_Foregrip_V1.glb-4fc5de90278a3ad5e4f24f60987f907b.scn"]
+source_file="res://Guns/Attachments - Universal/Attachment_Foregrip_V1.glb"
+dest_files=["res://.godot/imported/Attachment_Foregrip_V1.glb-4c94aeb3117be3495c562522b75a1cda.scn"]
 
 [params]
 

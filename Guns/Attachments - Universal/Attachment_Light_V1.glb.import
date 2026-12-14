@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c4vlmhpngxhir"
-path="res://.godot/imported/Attachment_Light_V1.glb-1810475376e84dbbcb55bc9682ce1455.scn"
+path="res://.godot/imported/Attachment_Light_V1.glb-016b4b0af7e1d709cb388d77ebc4f873.scn"
 
 [deps]
 
-source_file="res://assets/ShooterEssentials_PolyPack-Starter_alstraInfinite/GLB/Guns/Attachments - Universal/Attachment_Light_V1.glb"
-dest_files=["res://.godot/imported/Attachment_Light_V1.glb-1810475376e84dbbcb55bc9682ce1455.scn"]
+source_file="res://Guns/Attachments - Universal/Attachment_Light_V1.glb"
+dest_files=["res://.godot/imported/Attachment_Light_V1.glb-016b4b0af7e1d709cb388d77ebc4f873.scn"]
 
 [params]
 

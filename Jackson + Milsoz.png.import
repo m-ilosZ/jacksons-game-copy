@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dwbbbmm4cxow6"
-path="res://.godot/imported/Jackson + Milsoz.png-333e843311d136caef290ef359f2c607.ctex"
+path="res://.godot/imported/Jackson + Milsoz.png-ec7cebd14ee0a04f08985b7a8d32044f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Jackson + Milsoz.png"
-dest_files=["res://.godot/imported/Jackson + Milsoz.png-333e843311d136caef290ef359f2c607.ctex"]
+source_file="res://Jackson + Milsoz.png"
+dest_files=["res://.godot/imported/Jackson + Milsoz.png-ec7cebd14ee0a04f08985b7a8d32044f.ctex"]
 
 [params]
 

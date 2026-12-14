@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://ct5tvmg86fp4k"
-path="res://.godot/imported/ZC57_Rigged.glb-7e84774d4ad85d8881369d49f70c9eea.scn"
+path="res://.godot/imported/ZC57_Rigged.glb-8ddf8f0eb61903392b91d16bcd9d324c.scn"
 
 [deps]
 
-source_file="res://assets/ShooterEssentials_PolyPack-Starter_alstraInfinite/GLB/Guns/ZC57/ZC57_Rigged.glb"
-dest_files=["res://.godot/imported/ZC57_Rigged.glb-7e84774d4ad85d8881369d49f70c9eea.scn"]
+source_file="res://Guns/ZC57/ZC57_Rigged.glb"
+dest_files=["res://.godot/imported/ZC57_Rigged.glb-8ddf8f0eb61903392b91d16bcd9d324c.scn"]
 
 [params]
 

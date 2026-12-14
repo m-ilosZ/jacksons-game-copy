@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://fb8c0gfxw8lr"
-path.s3tc="res://.godot/imported/SandbagWallV2_AlstraInifnite_256_MainTexture.png-661e82a93fe9e44d9fd992d3c790f2fd.s3tc.ctex"
+path.s3tc="res://.godot/imported/SandbagWallV2_AlstraInifnite_256_MainTexture.png-1262f00aa4c16166471f0b3bf3335986.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://assets/ShooterEssentials_PolyPack-Starter_alstraInfinite/GLB/Props/SandbagWallV2_AlstraInifnite_256_MainTexture.png"
-dest_files=["res://.godot/imported/SandbagWallV2_AlstraInifnite_256_MainTexture.png-661e82a93fe9e44d9fd992d3c790f2fd.s3tc.ctex"]
+source_file="res://Props/SandbagWallV2_AlstraInifnite_256_MainTexture.png"
+dest_files=["res://.godot/imported/SandbagWallV2_AlstraInifnite_256_MainTexture.png-1262f00aa4c16166471f0b3bf3335986.s3tc.ctex"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c7aph78queqt6"
-path="res://.godot/imported/CanteenV1.glb-0bce60676a0cb9b688c6412cd53e7724.scn"
+path="res://.godot/imported/CanteenV1.glb-6b092c56bce4fdf9dc3d3be88b35d959.scn"
 
 [deps]
 
-source_file="res://assets/ShooterEssentials_PolyPack-Starter_alstraInfinite/GLB/Props/CanteenV1.glb"
-dest_files=["res://.godot/imported/CanteenV1.glb-0bce60676a0cb9b688c6412cd53e7724.scn"]
+source_file="res://Props/CanteenV1.glb"
+dest_files=["res://.godot/imported/CanteenV1.glb-6b092c56bce4fdf9dc3d3be88b35d959.scn"]
 
 [params]
 
