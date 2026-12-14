@@ -1,5 +1,5 @@
 6d3b77f294a95ad2bb592a87da89201d
-::res://::1797283442
+::res://::1797284749
 booster_pad.gd::GDScript::981746373542174392::1797283249::0::1::::<>Area3D<><>0<>0<><>::
 boost_pad.gd::GDScript::8645422307794357633::1797283249::0::1::::<>Area3D<><>0<>0<><>::
 crosshair-001.png::CompressedTexture2D::2724438207040416121::1797283249::1797283416::1::::<><><>0<>0<>d85ef6f44c575802b7db1315fbb2f68a<>res://.godot/imported/crosshair-001.png-1ec83e2f1b60b1abf512ebf08b8d53bc.ctex::
@@ -12,8 +12,8 @@ Jackson + Milsoz (1).png::CompressedTexture2D::8076901995760743301::1797283249::
 Jackson + Milsoz.png::CompressedTexture2D::8705544141795822395::1797283249::1797283416::1::::<><><>0<>0<>a666cf9392406f6a438d65dd06f94040<>res://.godot/imported/Jackson + Milsoz.png-ec7cebd14ee0a04f08985b7a8d32044f.ctex::
 label.gd::GDScript::4007649470784912382::1797283249::0::1::::<>Label<><>0<>0<><>::
 machine gun.mp3::AudioStreamMP3::5720916418260962091::1797283249::1797283416::1::::<><><>0<>0<>edb942b3f6f204c13301e2496bf40687<>res://.godot/imported/machine gun.mp3-11755139804e92655d22bc3a29537764.mp3str::
-main.gd::GDScript::3503577843357357130::1797283416::0::1::::<>Node3D<><>0<>0<><>::
-main.tscn::PackedScene::6725633748810933587::1797283416::0::1::::<><><>0<>0<><>::uid://bp6fod8b87yhm::::res://main.gd<>uid://dpx72icv41w15::::res://player1.tscn<>uid://bxdlnv4cy2gh7::::res://label.gd<>uid://dncrnptks4s6x::::res://Jackson + Milsoz (1).png<>uid://cx0olavpftspp::::res://images (1).jpeg<>uid://dvf53vxwj7wmb::::res://boost_pad.gd
+main.gd::GDScript::3503577843357357130::1797283470::0::1::::<>Node3D<><>0<>0<><>::
+main.tscn::PackedScene::6725633748810933587::1797283470::0::1::::<><><>0<>0<><>::uid://bp6fod8b87yhm::::res://main.gd<>uid://dpx72icv41w15::::res://player1.tscn<>uid://bxdlnv4cy2gh7::::res://label.gd<>uid://dncrnptks4s6x::::res://Jackson + Milsoz (1).png<>uid://cx0olavpftspp::::res://images (1).jpeg<>uid://dvf53vxwj7wmb::::res://boost_pad.gd
 MGP7_Rigged.glb::PackedScene::1599955419083830348::1797283249::1797283416::1::::<><><>0<>0<>f89278c3f01b18c2782e83f2cf9ac4f2<>res://.godot/imported/MGP7_Rigged.glb-0f33d97eeb5f240b577e17621fb20e53.scn::uid://clvgidobfwjho::::res://MGP7_Rigged_AlstraInifnite_256_MainTexture.png
 MGP7_Rigged_AlstraInifnite_256_MainTexture.png::CompressedTexture2D::5588649347797956288::1797283416::1797283416::1::::<><><>0<>0<>5569f48a08221696fa4f32b893d12d1b<>res://.godot/imported/MGP7_Rigged_AlstraInifnite_256_MainTexture.png-36ac576e01fd2383aacf7f5200e551d3.s3tc.ctex::
 player1.tscn::PackedScene::8261566978467478698::1797283416::0::1::::<><><>0<>0<><>::uid://dbfeg2relphkt::::res://player_1.gd<>uid://w2bbc8tjhj3i::::res://MGP7_Rigged.glb<>uid://cipljovufnn1b::::res://crosshair-020.png<>uid://cnriwmfhxhav0::::res://machine gun.mp3
